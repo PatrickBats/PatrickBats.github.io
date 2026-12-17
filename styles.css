@@ -30,6 +30,8 @@ body {
 }
 
 .nav-container {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
     max-width: 800px;
     margin: 0 auto;
     padding: 1rem 2rem;
