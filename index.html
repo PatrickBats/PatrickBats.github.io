@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Patrick Batsell</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="julia.js?v=2" defer></script>
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script src="julia.js?v=3" defer></script>
 </head>
 <body>
 <main>
@@ -87,8 +87,17 @@
   </section>
 </main>
 <dialog aria-label="Julia set explorer">
-  <canvas aria-label="Move your pointer or drag to change the Julia set. Scroll or use plus and minus to zoom. Drag to pan when zoomed. Arrow keys adjust the shape."></canvas>
-  <button aria-label="Close explorer" autofocus>×</button>
+  <canvas aria-label="Julia set. Drag up to zoom, shift-drag to pan, or pinch with two fingers."></canvas>
+  <canvas id="deep" hidden aria-hidden="true"></canvas>
+  <button aria-label="Close explorer" class="close">×</button>
+  <div class="tools">
+    <span class="hint">Drag up to zoom · Shift + drag to pan</span>
+    <button id="dive">Endless zoom</button>
+    <button id="less" aria-label="Zoom out">−</button>
+    <output id="level">1×</output>
+    <button id="more" aria-label="Zoom in">+</button>
+    <button id="reset">Reset</button>
+  </div>
 </dialog>
 </body>
 </html>
